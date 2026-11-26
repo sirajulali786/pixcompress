@@ -1,0 +1,174 @@
+.pixcompress-media-badge {
+	display: inline-block;
+	padding: 3px 8px;
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.02em;
+}
+
+.pixcompress-media-badge--done {
+	background: #ecfdf3;
+	color: #067647;
+}
+
+.pixcompress-media-badge--pending {
+	background: #fff7ed;
+	color: #c2410c;
+}
+
+.pixcompress-media-actions {
+	margin: 10px 0 0;
+}
+
+.pixcompress-media-limit {
+	display: block;
+	margin: 0 0 8px;
+	color: #9a3412;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.pixcompress-media-cell .pixcompress-diff {
+	margin: 0 0 12px;
+}
+
+.pixcompress-diff {
+	margin: 0;
+}
+
+.pixcompress-diff-frame {
+	position: relative;
+	overflow: hidden;
+	border-radius: 10px;
+	background: #111;
+	user-select: none;
+	line-height: 0;
+}
+
+.pixcompress-diff-after,
+.pixcompress-diff-before {
+	display: block;
+	width: 100%;
+	height: auto;
+	max-width: none;
+	pointer-events: none;
+}
+
+.pixcompress-diff-before-clip {
+	position: absolute;
+	top: 0;
+	left: 0;
+	bottom: 0;
+	overflow: hidden;
+}
+
+.pixcompress-diff-before {
+	position: absolute;
+	top: 0;
+	left: 0;
+	max-width: none;
+	height: 100%;
+	width: auto;
+}
+
+.pixcompress-diff-bar {
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	width: 2px;
+	margin-left: -1px;
+	background: #fff;
+	box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.2);
+	pointer-events: none;
+	z-index: 2;
+}
+
+.pixcompress-diff-knob {
+	position: absolute;
+	top: 50%;
+	width: 44px;
+	height: 44px;
+	margin: -22px 0 0 -22px;
+	border: 0;
+	border-radius: 50%;
+	background: #2bb0d6;
+	color: #fff;
+	font-size: 16px;
+	line-height: 1;
+	cursor: ew-resize;
+	z-index: 3;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
+
+.pixcompress-diff-knob span {
+	display: block;
+	margin-top: 1px;
+	letter-spacing: 1px;
+}
+
+.pixcompress-diff-range {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	opacity: 0;
+	cursor: ew-resize;
+	z-index: 4;
+}
+
+.pixcompress-diff-tag {
+	position: absolute;
+	bottom: 12px;
+	z-index: 5;
+	padding: 6px 10px;
+	border-radius: 4px;
+	font-size: 11px;
+	font-weight: 800;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: #fff;
+	pointer-events: none;
+}
+
+.pixcompress-diff-tag--before {
+	left: 12px;
+	background: rgba(20, 20, 20, 0.82);
+}
+
+.pixcompress-diff-tag--after {
+	right: 12px;
+	background: #2bb0d6;
+}
+
+.media-modal .attachment-info .pixcompress-diff,
+.media-modal .compat-field-pixcompress_optimizer .pixcompress-diff {
+	display: none;
+}
+
+.media-modal .thumbnail.has-pixcompress-diff > img,
+.media-modal .details-image.has-pixcompress-diff > img {
+	display: none;
+}
+
+.compat-field-pixcompress_optimizer th {
+	display: none;
+}
+
+.compat-field-pixcompress_optimizer td {
+	width: 100%;
+	padding-left: 0 !important;
+}
+
+@media (max-width: 782px) {
+	.pixcompress-diff-tag {
+		font-size: 10px;
+		padding: 4px 8px;
+	}
+	.pixcompress-diff-knob {
+		width: 36px;
+		height: 36px;
+		margin: -18px 0 0 -18px;
+	}
+}
